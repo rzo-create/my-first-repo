@@ -1,0 +1,206 @@
+<title>ゲッティー Tシャツ案</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&family=Permanent+Marker&family=Titan+One&family=Graduate&family=Archivo+Black&family=IBM+Plex+Mono:wght@500;700&display=swap">
+<style>
+/* Layout: asphalt ground; final A×C design shown in two colorways (front/back), then what went into it */
+:root{
+  --ground:#1b1c1e; --line:#3a3b3e; --ink:#f2efe8; --mute:#a6a39b;
+  --tomato:#e3241b; --noodle:#f6c63c; --basil:#2f8f46; --mustard:#e4a00e;
+  --tee-black:#141414; --tee-white:#f4f3ef;
+  --f-display:"Dela Gothic One","Hiragino Sans","Noto Sans JP",sans-serif;
+  --f-body:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;
+  --f-hand:"Permanent Marker","Comic Sans MS",cursive;
+  --f-bubble:"Titan One","Arial Rounded MT Bold",sans-serif;
+  --f-varsity:"Graduate","Rockwell",serif;
+  --f-block:"Archivo Black","Arial Black",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,monospace;
+  color-scheme:dark;
+}
+body{background:var(--ground);color:var(--ink);font-family:var(--f-body);line-height:1.7;
+  background-image:radial-gradient(rgba(255,255,255,.025) 1px,transparent 1px);background-size:4px 4px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 64px}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;color:var(--noodle);text-transform:uppercase}
+h1{font-family:var(--f-display);font-weight:400;font-size:clamp(28px,5vw,48px);line-height:1.15;margin:.2em 0 .3em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--tomato)}
+h1 s{text-decoration-thickness:.08em;text-decoration-color:var(--noodle)}
+.lead{color:var(--mute);max-width:62ch;margin:0}
+header{padding-bottom:28px;border-bottom:2px solid var(--line)}
+
+.ways{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding-block:44px;border-bottom:2px solid var(--line)}
+.way h2{font-family:var(--f-mono);font-size:13px;letter-spacing:.14em;color:var(--mute);font-weight:500;margin:0 0 12px}
+.way h2 b{color:var(--ink);font-weight:700}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.side{display:flex;flex-direction:column;align-items:center;gap:6px}
+.side>span{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;color:var(--mute)}
+
+/* tee + colorway tokens */
+.tee{position:relative;width:100%;aspect-ratio:300/330;max-width:100%;
+  --body:var(--tee-black);--collar:#2a2a2a;--on:#f4f3ef;--sticker:#f4f3ef;--crown:var(--noodle);--hand:#f4f3ef}
+.tee.w{--sticker:#141414;--body:var(--tee-white);--collar:#d6d4ce;--on:#141414;--crown:#141414;--hand:#141414}
+.tee>svg.body{position:absolute;inset:0;width:100%;height:100%;fill:var(--body);filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+.tee>svg.collar{position:absolute;inset:0;width:100%;height:100%;stroke:var(--collar);fill:none}
+.print{position:absolute;left:24%;width:52%;top:14%;height:78%;display:flex;flex-direction:column;align-items:center;container-type:inline-size}
+.chest-r{position:absolute;top:21.5%;left:30%;width:11%}
+.chest-l{position:absolute;top:23.5%;right:26%;width:19.2%}
+
+/* hand-drawn bits */
+.crown{fill:none;stroke:var(--crown);stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+.hand{font-family:var(--f-hand);color:var(--hand);line-height:1;white-space:nowrap}
+.strike{position:relative;display:inline-block}
+.strike::after{content:"";position:absolute;left:-6%;right:-6%;top:52%;height:.13em;background:currentColor;transform:rotate(-4deg)}
+
+/* back */
+.arc{width:100%;overflow:visible;display:block}
+.arc{filter:drop-shadow(0 0 1.6cqw rgba(228,160,14,.45))}
+.arc text{font-family:var(--f-varsity);font-size:40px;fill:var(--tomato);stroke:var(--on);stroke-width:2px;paint-order:stroke;letter-spacing:3px}
+.arc text.arc-back{stroke:var(--mustard);stroke-width:9px;stroke-linejoin:round}
+.tm{position:absolute;right:4%;top:10%;font-size:6cqw}
+.top{position:relative;width:100%}
+.stage{position:relative;width:100%;aspect-ratio:1/.98;margin-top:5%}
+.stage .ring{position:absolute;left:4%;top:-2%;width:92%;opacity:.5;transform:rotate(-19deg)}
+.sauce{position:absolute;left:-2%;top:-3%;width:104%;height:62%}
+.stage .chara{position:absolute;left:29.5%;top:24%;width:41%;filter:drop-shadow(.6cqw 0 0 var(--sticker)) drop-shadow(-.6cqw 0 0 var(--sticker)) drop-shadow(0 .6cqw 0 var(--sticker)) drop-shadow(0 -.6cqw 0 var(--sticker)) drop-shadow(.6cqw .9cqw 0 rgba(0,0,0,.35))}
+.splat{position:absolute;left:37%;top:-15%;width:28%;z-index:1}
+.splat g{stroke:#8f0f09;stroke-width:1.6;stroke-linejoin:round}
+.brick{position:absolute;left:-8%;top:-6%;width:116%;height:106%;opacity:.16;-webkit-mask:radial-gradient(closest-side,#000 40%,transparent);mask:radial-gradient(closest-side,#000 40%,transparent)}
+.doodle{position:absolute;transform:rotate(var(--r,0deg))}
+.doodle svg{display:block;width:100%;height:auto;overflow:visible}
+.wd{position:absolute;line-height:1;transform:rotate(var(--r,0deg));color:var(--on);text-shadow:0 0 .35em color-mix(in srgb,currentColor 55%,transparent)}
+.wd i{font-style:normal;font-size:.7em;vertical-align:.4em;color:var(--hand)}
+.wd.box{border:.6cqw solid currentColor;padding:.08em .18em}
+.wd.ul{border-bottom:.7cqw solid currentColor}
+.arrow{position:absolute;right:24%;top:31%;width:9%;stroke:var(--hand);fill:none;stroke-width:3;stroke-linecap:round}
+.tag{font-family:var(--f-hand);color:var(--tomato);font-size:15cqw;line-height:.95;transform:rotate(-5deg);text-align:center;margin-top:2%}
+.bubble{display:block;font-family:var(--f-bubble);font-size:16cqw;letter-spacing:.01em;color:var(--mustard);-webkit-text-stroke:1.5cqw var(--tomato);paint-order:stroke fill;text-shadow:1cqw 0 0 var(--basil),-1cqw 0 0 var(--basil),0 1cqw 0 var(--basil),0 -1cqw 0 var(--basil),.7cqw .7cqw 0 var(--basil),-.7cqw .7cqw 0 var(--basil),.7cqw -.7cqw 0 var(--basil),-.7cqw -.7cqw 0 var(--basil),1.2cqw 1.6cqw 0 var(--on)}
+.tag small{display:block;font-size:.4em;color:var(--on);margin-top:.15em}
+.stencil{font-family:var(--f-block);font-size:6.6cqw;letter-spacing:.24em;color:var(--on);border:.7cqw solid var(--on);box-shadow:0 0 3cqw color-mix(in srgb,var(--on) 30%,transparent),inset 0 0 3cqw color-mix(in srgb,var(--on) 18%,transparent);text-shadow:0 0 1.2cqw color-mix(in srgb,var(--on) 60%,transparent);padding:.35em .6em .35em .84em;margin-top:4%;white-space:nowrap}
+.stencil b{color:var(--tomato);font-weight:400;letter-spacing:.06em}
+
+/* front */
+.chest-r .c-chara{width:100%;display:block;position:relative}
+.chest-r::before{content:"";position:absolute;inset:-22% -30%;background:radial-gradient(closest-side,rgba(228,160,14,.75),rgba(228,160,14,.35) 55%,transparent);filter:blur(.15vw);border-radius:50%}
+.chest-l{filter:drop-shadow(0 0 .5vw rgba(227,36,27,.35))}
+.chest-l .logo{width:100%;display:block}
+
+/* recipe */
+.recipe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding-block:44px;border-bottom:2px solid var(--line)}
+.recipe h3{font-family:var(--f-display);font-weight:400;font-size:20px;margin:0 0 10px}
+.recipe h3 small{display:block;font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;color:var(--noodle)}
+.recipe ul{margin:0;padding-left:1.1em;color:var(--ink);font-size:14px;display:grid;gap:6px}
+.recipe li::marker{color:var(--tomato)}
+.tips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-top:40px}
+.tips h4{font-family:var(--f-display);font-weight:400;font-size:17px;margin:0 0 6px;color:var(--noodle)}
+.tips p{margin:0;color:var(--mute);font-size:14px}
+footer{margin-top:36px;font-size:12px;color:var(--mute);font-family:var(--f-mono)}
+@media (max-width:820px){.ways,.recipe,.tips{grid-template-columns:1fr}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="tee" viewBox="0 0 300 330"><path d="M100 12 C118 30 182 30 200 12 L268 40 Q280 46 284 58 L296 110 L250 124 L236 96 L236 316 Q236 324 228 324 L72 324 Q64 324 64 316 L64 96 L50 124 L4 110 L16 58 Q20 46 32 40 Z"/></symbol>
+    <symbol id="collar-front" viewBox="0 0 300 330"><path d="M100 12 C112 40 188 40 200 12" stroke-width="7"/></symbol>
+    <symbol id="collar-back" viewBox="0 0 300 330"><path d="M100 12 C120 22 180 22 200 12" stroke-width="6"/></symbol>
+  </defs>
+</svg>
+
+<template id="back-tpl">
+  <div class="print">
+    <div class="top">
+      <svg class="arc" viewBox="0 0 300 70" aria-label="AL DENTE"><path id="ARCID" d="M30 66 Q150 4 270 66" fill="none"/><text class="arc-back" text-anchor="middle"><textPath href="#ARCID" startOffset="50%">AL DENTE</textPath></text><text text-anchor="middle"><textPath href="#ARCID" startOffset="50%">AL DENTE</textPath></text></svg>
+      <span class="hand tm">™</span>
+    </div>
+    <div class="stage">
+      <svg class="brick" aria-hidden="true"><defs><pattern id="BRICKID" width="24" height="12" patternUnits="userSpaceOnUse"><path d="M0 0.5H24M0 6.5H24M0.5 0.5V6.5M12.5 6.5V12.5" stroke="var(--on)" stroke-width="1" fill="none"/></pattern></defs><rect width="100%" height="100%" fill="url(#BRICKID)"/></svg>
+      <img class="ring" src="__RING__" alt="">
+      <svg class="sauce" viewBox="0 0 200 110" preserveAspectRatio="none" aria-hidden="true" fill="var(--tomato)">
+          <path d="M0 0 H200 V9 Q190 12 186 10 V46 a5 5 0 0 1 -10 0 V12 Q168 14 160 11 V30 a4 4 0 0 1 -8 0 V12 Q140 15 132 12 V78 a6 6 0 0 1 -12 0 V13 Q110 16 102 12 V40 a4.5 4.5 0 0 1 -9 0 V13 Q84 15 76 11 V96 a6 6 0 0 1 -12 0 V12 Q56 14 48 11 V34 a4 4 0 0 1 -8 0 V12 Q30 15 24 11 V60 a5 5 0 0 1 -10 0 V11 Q6 12 0 9 Z"/>
+          <circle cx="70" cy="106" r="3"/><circle cx="126" cy="88" r="2.6"/><circle cx="181" cy="55" r="2.2"/><circle cx="19" cy="68" r="2"/><circle cx="148" cy="44" r="1.6"/><circle cx="34" cy="44" r="1.4"/><circle cx="96" cy="50" r="1.8"/>
+        </svg>
+      <svg class="splat" viewBox="-10 -6 120 112" aria-hidden="true"><g fill="var(--tomato)"><path d="M91.1 50.0 Q85.9 52.8 80.8 55.6 Q77.8 57.6 74.8 59.5 Q80.0 66.0 85.3 72.5 Q76.2 69.8 67.1 67.1 Q65.2 69.6 63.3 72.0 Q61.4 77.6 59.4 83.1 Q54.7 77.6 50.0 72.0 Q46.9 71.8 43.9 71.6 Q36.1 78.8 28.4 86.0 Q30.5 76.7 32.6 67.4 Q30.1 65.8 27.7 64.2 Q15.1 66.3 2.5 68.3 Q11.1 61.9 19.7 55.5 Q20.0 52.8 20.2 50.0 Q13.5 46.0 6.7 42.1 Q13.5 40.3 20.3 38.5 Q23.8 37.0 27.3 35.5 Q26.4 30.4 25.4 25.3 Q31.4 27.2 37.3 29.0 Q40.0 26.7 42.7 24.5 Q46.4 19.1 50.0 13.8 Q53.5 19.6 57.0 25.5 Q59.9 27.1 62.8 28.7 Q69.4 26.3 75.9 24.0 Q73.7 30.2 71.4 36.3 Q73.5 38.2 75.6 40.1 Q85.7 40.9 95.7 41.7Z"/><circle cx="97.8" cy="61.8" r="3"/><circle cx="67.0" cy="85.0" r="2.2"/><circle cx="11.7" cy="78.1" r="2.6"/><circle cx="4.1" cy="36.2" r="2"/><circle cx="33.4" cy="8.9" r="1.6"/><circle cx="88.8" cy="24.7" r="2.4"/><circle cx="71.9" cy="7.0" r="1.3"/><path d="M44 80 v18 a4 4 0 0 0 8 0 v-18z M62 76 v10 a3 3 0 0 0 6 0 v-10z"/></g><ellipse cx="38" cy="36" rx="9" ry="5" fill="#ff6a55" transform="rotate(-25 38 36)"/><circle cx="58" cy="30" r="3" fill="#ff8a78"/><ellipse cx="66" cy="58" rx="5" ry="3" fill="#ff6a55"/></svg>
+      <img class="chara" src="__CHARA__" alt="">
+      <span class="doodle" style="left:44%;top:2%;width:7%;--r:12deg"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.2l7.1-.6z" fill="var(--mustard)" stroke="var(--on)" stroke-width="1.2" stroke-linejoin="round"/></svg></span><span class="doodle" style="left:20%;top:50%;width:6%;--r:-20deg"><svg viewBox="0 0 24 24" fill="none" stroke="var(--on)" stroke-width="2" stroke-linecap="round"><path d="M8 2v6a4 4 0 0 0 8 0V2M12 2v7M12 12v10"/></svg></span><span class="doodle" style="right:20%;top:44%;width:6.5%;--r:8deg"><svg viewBox="0 0 24 24"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z" fill="var(--tomato)" stroke="var(--mustard)" stroke-width="1.4"/></svg></span><span class="doodle" style="left:44%;top:88%;width:6.5%;--r:0deg"><svg viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.3"><circle cx="12" cy="12" r="10" fill="#e8742a"/><path d="M2 12h20M12 2v20M5 5c4 4 4 10 0 14M19 5c-4 4-4 10 0 14"/></svg></span><span class="doodle" style="right:24%;top:80%;width:5.5%;--r:-14deg"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.2l7.1-.6z" fill="var(--basil)" stroke="var(--on)" stroke-width="1.2" stroke-linejoin="round"/></svg></span><span class="doodle" style="left:2%;top:40%;width:4.5%;--r:20deg"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.2l7.1-.6z" fill="var(--tomato)" stroke="var(--on)" stroke-width="1.2" stroke-linejoin="round"/></svg></span>
+      <svg class="arrow" viewBox="0 0 40 24" aria-hidden="true"><path d="M38 4 Q18 2 6 18 M6 18 l2 -9 M6 18 l9 -2"/></svg>
+      <span class="hand wd " style="left:-3%;top:6%;font-size:8cqw;color:var(--mustard);--r:-10deg">CARBONARA</span><span class="hand wd " style="right:-3%;top:25%;font-size:6.2cqw;--r:4deg">TOMATO<i>©</i></span><span class="hand wd " style="right:-5%;top:21%;font-size:6cqw;color:var(--tomato);writing-mode:vertical-rl;--r:0deg">PEPERONCINO</span><span class="hand wd box" style="left:0;top:25%;font-size:7cqw;color:var(--mustard);--r:-4deg">CREAM<i>©</i></span><span class="hand wd " style="left:3%;top:43%;font-size:5.4cqw;color:var(--tomato);--r:-7deg">7 MIN.</span><span class="hand wd " style="left:-6%;top:61%;font-size:6.4cqw;color:var(--tomato);--r:3deg"><span class="strike">BOLOGNESE</span></span><span class="hand wd ul" style="right:4%;top:52%;font-size:6.4cqw;color:var(--basil);--r:-6deg">PESTO</span><span class="hand wd " style="right:-3%;top:68%;font-size:5.6cqw;color:var(--tomato);--r:5deg">ARRABBIATA<i>™</i></span><span class="hand wd " style="left:31%;top:73%;font-size:5.6cqw;--r:-2deg"><span class="strike">VONGOLE</span></span><span class="hand wd " style="left:-2%;top:86%;font-size:4cqw;letter-spacing:.06em;color:var(--tomato);--r:-3deg">GARLIC GARLIC GARLIC</span><span class="hand wd ul" style="left:6%;top:71%;font-size:6cqw;color:var(--basil);--r:-8deg">BASIL</span><span class="hand wd " style="right:0;top:86%;font-size:4.6cqw;color:var(--basil);--r:2deg">OLIVE OIL</span>
+    </div>
+    <div class="tag">AND ONE<small>streetball &amp; <span class="strike">pasta</span> spaghetti</small></div>
+    <div class="stencil">NOODLE COURT <b>#01</b></div>
+  </div>
+</template>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">すぱげってぃー AND ONE · Tシャツ デザイン案 v3</div>
+  <h1>グラフィティ・<em>ポップ</em>版<br>「<s>PASTA</s> ゲッティー」</h1>
+  <p class="lead">今の案の骨組みに、ジェミニ案のグラフィティ要素（トマトのしぶき、スプレーのにじみ、落書きアイコン、うっすらレンガ壁）を足して、ポップにまとめた版です。ゲッティー本人は元のイラストのまま、白いふちを付けてステッカー風にしています。</p>
+</header>
+
+<section class="ways">
+  <div class="way">
+    <h2><b>黒ボディ</b> · 緑と赤</h2>
+    <div class="pair">
+      <div class="side"><div class="tee k">
+        <svg class="body"><use href="#tee"/></svg><svg class="collar"><use href="#collar-front"/></svg>
+        <div class="chest-r"><img class="c-chara" src="__SIL_W__" alt=""></div><div class="chest-l"><img class="logo" src="__LOGO_W__" alt="AND ONE"></div>
+      </div><span>FRONT</span></div>
+      <div class="side"><div class="tee k" data-back="arcK">
+        <svg class="body"><use href="#tee"/></svg><svg class="collar"><use href="#collar-back"/></svg>
+      </div><span>BACK</span></div>
+    </div>
+  </div>
+  <div class="way">
+    <h2><b>白ボディ</b> · 緑と赤</h2>
+    <div class="pair">
+      <div class="side"><div class="tee w">
+        <svg class="body"><use href="#tee"/></svg><svg class="collar"><use href="#collar-front"/></svg>
+        <div class="chest-r"><img class="c-chara" src="__SIL_K__" alt=""></div><div class="chest-l"><img class="logo" src="__LOGO_K__" alt="AND ONE"></div>
+      </div><span>FRONT</span></div>
+      <div class="side"><div class="tee w" data-back="arcW">
+        <svg class="body"><use href="#tee"/></svg><svg class="collar"><use href="#collar-back"/></svg>
+      </div><span>BACK</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="recipe">
+  <div>
+    <h3><small>FROM 案 A</small>カレッジの骨組み</h3>
+    <ul>
+      <li>アーチ文字の「AL DENTE」（赤に縁取り）</li>
+      <li>背番号「#01」をステンシルの中に</li>
+      <li>「STREETBALL &amp; SPAGHETTI」の一文</li>
+    </ul>
+  </div>
+  <div>
+    <h3><small>FROM 案 C</small>落書きとトマトソース</h3>
+    <ul>
+      <li>AL DENTE の下から派手に垂れるトマトソース</li>
+      <li>手書きタグの「AND ONE」</li>
+      <li>四角で囲んだ「NOODLE COURT」</li>
+    </ul>
+  </div>
+  <div>
+    <h3><small>BASQUIAT っぽさ</small>手描きの書き込み</h3>
+    <ul>
+            <li>パスタの名前を書き散らす：CARBONARA、PEPERONCINO、CREAM、PESTO、BASIL、ARRABBIATA など。色は濃い黄色・赤・緑</li>
+      <li>線で消した文字：<span class="strike">BOLOGNESE</span>、<span class="strike">VONGOLE</span>、<span class="strike">PASTA</span></li>
+      <li>©・™・矢印・四角囲み・下線のメモ書き</li>
+    </ul>
+  </div>
+</section>
+
+<section class="tips">
+  <div><h4>どっちの色にするか</h4><p>黒はアーチ文字の黄色が強く出て、ストリート感が強め。白は手描きの黒線が効いて、バスキアっぽさがよりはっきり出ます。迷ったら黒をスタッフ用、白を物販用に分けるのもありです。</p></div>
+  <div><h4>刷り方</h4><p>表はゲッティーのシルエットとロゴの線が同じ色なので、ボールの赤と合わせて2色です。シルクなら2版で刷れます。背中はフルカラーなのでDTFかインクジェット転写が向いてます。手描きの書き込みは、本番では実際にマーカーで描いてスキャンすると、線のかすれが出てぐっと良くなります。</p></div>
+  <div><h4>バスキアの扱い</h4><p>入れているのは消し線・©・手書きの文字といった画風の要素だけで、バスキアの実際の作品やサインは使っていません。本人の絵や名前をそのまま載せると権利の問題が出るので、この線は守るのがおすすめです。</p></div>
+</section>
+<footer>モックアップはイメージです。色味・サイズは実際の刷り上がりと異なります。</footer>
+</div>
+
+<script>
+// fill each back with the shared back design (unique arc path id per tee)
+const tpl=document.getElementById('back-tpl').innerHTML;
+document.querySelectorAll('.tee[data-back]').forEach(t=>{
+  t.insertAdjacentHTML('beforeend',tpl.replaceAll('ARCID',t.dataset.back).replaceAll('BRICKID','brick'+t.dataset.back));
+});
+</script>
