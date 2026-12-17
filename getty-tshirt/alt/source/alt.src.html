@@ -40,9 +40,9 @@ h2{font-family:var(--f-display);font-weight:400;font-size:28px;line-height:1.2;m
 /* A: sketch */
 .a-art{width:84%;aspect-ratio:573/620;--c:var(--line-ink);--m:url(__SKETCH__)}
 .a-name{font-family:var(--f-script);color:var(--line-ink);font-size:17cqw;line-height:1;margin-top:3%;transform:rotate(-4deg);white-space:nowrap}
-.a-sub{font-family:var(--f-block);color:var(--line-ink);font-size:4.4cqw;letter-spacing:.3em;margin-top:3%;white-space:nowrap}
-.a1{--body:#1f5a49;--collar:#2b6e5b;--line-ink:#a8e3d1}
-.a2{--body:#141414;--collar:#2a2a2a;--line-ink:#f1e6cc}
+.sub{font-family:var(--f-block);color:var(--sub-red);font-size:6.2cqw;letter-spacing:.14em;margin-top:3%;white-space:nowrap}
+.a1{--body:#1f5a49;--collar:#2b6e5b;--line-ink:#a8e3d1;--sub-red:#e0473a}
+.a2{--body:#141414;--collar:#2a2a2a;--line-ink:#f1e6cc;--sub-red:#d0262c}
 
 /* B: knock-out fill + red */
 .b-art{position:relative;width:100%;aspect-ratio:735/770}
@@ -50,12 +50,14 @@ h2{font-family:var(--f-display);font-weight:400;font-size:28px;line-height:1.2;m
 .b-cream{--c:var(--fill);--m:url(__BCREAM__)}
 .b-red{--c:var(--red);--m:url(__BRED__)}
 .b-name{font-family:var(--f-pop);color:var(--fill);font-size:12.4cqw;line-height:1;margin-top:1%;white-space:nowrap;letter-spacing:.01em}
-.b-tag{display:flex;align-items:center;gap:.5em;margin-top:3%;font-family:var(--f-block);font-size:4.6cqw;letter-spacing:.12em;color:var(--fill);white-space:nowrap}
-.b-tag b{font-weight:400;background:var(--red);color:var(--fill);padding:.2em .5em .15em}
-.b1{--body:#1c2541;--collar:#2a3558;--fill:#f1e4c6;--red:#c8242a}
-.b2{--body:#141414;--collar:#2a2a2a;--fill:#f1e4c6;--red:#d0262c}
+.b1{--body:#1c2541;--collar:#2a3558;--fill:#f1e4c6;--red:#c8242a;--sub-red:#d93a33}
+.b2{--body:#141414;--collar:#2a2a2a;--fill:#f1e4c6;--red:#d0262c;--sub-red:#d0262c}
 
 footer{margin-top:32px;font-size:13px;color:var(--mute)}
+.ideas{grid-template-columns:1fr;gap:20px}
+.ideas figure{margin:0}
+.ideas img{display:block;width:100%;border-radius:6px}
+.ideas figcaption{font-size:13px;color:var(--mute);margin-top:6px}
 @media(max-width:820px){section{grid-template-columns:1fr}}
 </style>
 
@@ -69,16 +71,16 @@ footer{margin-top:32px;font-size:13px;color:var(--mute)}
 <div class="wrap">
 <header>
   <h1>ゲッティー 別案</h1>
-  <p class="lead">バスケブランドのマスコットTみたいに、キャラ1体を胸の真ん中に置いて、色を絞った2案です。ゲッティーは今までと同じ絵をもとにしています。</p>
+  <p class="lead">バスケブランドのマスコットTみたいに、キャラ1体を胸の真ん中に置いて、色を絞った2案（A・B）です。ゲッティーは今までと同じ絵をもとにしています。最後に、ジェミニに考えてもらったポーズのアイデアも載せています。</p>
 </header>
 
 <section>
   <div class="pair" id="pair-a"></div>
   <div class="info">
     <h2>A. スケッチ線画</h2>
-    <p>ゲッティーを鉛筆で描いたようなラフな線画にして、1色で刷る案です。影の部分には斜めの線を入れて、手描きの感じを出しています。</p>
+    <p>ゲッティーを鉛筆で描いたようなラフな線画にした案です。影の部分には斜めの線を入れて、手描きの感じを出しています。</p>
     <ul>
-      <li>色は1色だけ。シルクスクリーン1版で刷れる</li>
+      <li>ゲッティーは1色。下の「AND ONE SPAGHETTI」だけ赤で、全部で2色</li>
       <li>下に筆記体で「Getty Al Dente」</li>
       <li>ボディは深い緑にミント色の線、黒にクリーム色の線</li>
     </ul>
@@ -91,11 +93,26 @@ footer{margin-top:32px;font-size:13px;color:var(--mute)}
     <h2>B. フォークとボール</h2>
     <p>片手にボール、もう片手に大きなフォーク。ゲッティーとフォークは1色で塗って、線の部分はボディの色が見えるように抜いています。</p>
     <ul>
-      <li>色は2色。ボールと頭のトマトだけ赤（ボールは細かい点の網）</li>
-      <li>下に「Twirlin' Noodle Court」と、赤い箱の「AND ONE」</li>
+      <li>色は2色。ボール、頭のトマト、下の小さい文字が赤（ボールは細かい点の網）</li>
+      <li>下に「Twirlin' Noodle Court」と、赤の「AND ONE SPAGHETTI」</li>
       <li>ボディは紺か黒に、クリームと赤</li>
     </ul>
   </div>
+</section>
+
+<section class="ideas">
+  <div class="info">
+    <h2>C. ポーズのアイデア（ジェミニ案）</h2>
+    <p>画像生成AIのジェミニに、同じ雰囲気で別のポーズを考えてもらったものです。ポーズのアイデアとして見てください。気に入ったポーズがあれば、ゲッティーを描いた人にそのポーズで描き直してもらうのが一番きれいです。</p>
+    <ul>
+      <li>案1：フォークを肩にかついで、ボールを抱える</li>
+      <li>案2：指でボールを回して、ウインク</li>
+      <li>案3：ベンチに座って、ジュースでひと休み</li>
+      <li>AIが描いたので、顔が元のゲッティーと少しちがい、1枚目はユニフォームの文字が崩れています</li>
+    </ul>
+  </div>
+  <figure><img src="__GEMMONO__" alt="ジェミニ案 線画版（紺・緑・白）"><figcaption>線画版</figcaption></figure>
+  <figure><img src="__GEMCOLOR__" alt="ジェミニ案 カラー版（紺・緑・白）"><figcaption>カラー版</figcaption></figure>
 </section>
 
 <footer>確認用のイメージです。色味・サイズは実際の刷り上がりと異なります。</footer>
@@ -104,8 +121,8 @@ footer{margin-top:32px;font-size:13px;color:var(--mute)}
 <script>
 {
   const tee = (cls, label, inner) => `<div class="side"><div class="tee ${cls}"><svg class="body"><use href="#tee"/></svg><svg class="collar"><use href="#collar"/></svg><div class="print">${inner}</div></div><span>${label}</span></div>`;
-  const a = `<i class="ink a-art"></i><div class="a-name">Getty Al Dente</div><div class="a-sub">SPAGHETTI AND ONE</div>`;
-  const b = `<div class="b-art"><i class="ink b-cream"></i><i class="ink b-red"></i></div><div class="b-name">Twirlin' Noodle Court</div><div class="b-tag"><b>AND ONE</b>SPAGHETTI</div>`;
+  const a = `<i class="ink a-art"></i><div class="a-name">Getty Al Dente</div><div class="sub">AND ONE SPAGHETTI</div>`;
+  const b = `<div class="b-art"><i class="ink b-cream"></i><i class="ink b-red"></i></div><div class="b-name">Twirlin' Noodle Court</div><div class="sub">AND ONE SPAGHETTI</div>`;
   document.getElementById('pair-a').innerHTML = tee('a1', '緑ボディ', a) + tee('a2', '黒ボディ', a);
   document.getElementById('pair-b').innerHTML = tee('b1', '紺ボディ', b) + tee('b2', '黒ボディ', b);
 }

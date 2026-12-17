@@ -48,15 +48,17 @@ python3 -c "from PIL import Image; a=[Image.open(f'proof/getty-{c}.png').convert
 
 公開ページ（本人のみ閲覧可）: https://claude.ai/artifact/T46ySfUwysUpXCyhJGzBwa
 
-- **A. スケッチ線画（1色）:** 鉛筆で描いたような線画のゲッティー＋筆記体「Getty Al Dente」＋「SPAGHETTI AND ONE」。ボディは緑（ミントの線）か黒（クリームの線）
-- **B. フォークとボール（2色）:** クリーム1色で塗ったゲッティーがボールとフォークを持つ。ボール（点の網）と頭のトマトだけ赤。「Twirlin' Noodle Court」＋赤い箱の「AND ONE」「SPAGHETTI」。ボディは紺か黒
+- **A. スケッチ線画（2色）:** 鉛筆で描いたような線画のゲッティー＋筆記体「Getty Al Dente」＋赤の「AND ONE SPAGHETTI」。ボディは緑（ミントの線）か黒（クリームの線）
+- **B. フォークとボール（2色）:** クリーム1色で塗ったゲッティーがボールとフォークを持つ。ボール（点の網）と頭のトマトだけ赤。「Twirlin' Noodle Court」＋赤の「AND ONE SPAGHETTI」。ボディは紺か黒
+- **C. ポーズのアイデア（ジェミニ案）:** 画像生成AIのジェミニが描いた、別ポーズの案（フォークを肩にかつぐ／指でボールを回す／ベンチでひと休み）。顔が元のゲッティーと少しちがうので、使うならゲッティーを描いた人に描き直してもらう
 
 | ファイル | 中身 |
 |---|---|
 | `alt/getty-alt.html` | 別案のページ（組み立て済み） |
 | `alt/source/alt.src.html` | ページの元データ |
 | `alt/assets/` | A案の線画、B案のクリーム部分と赤部分（色は付けずに形だけ持つマスク画像） |
-| `alt/proof/` | マスター確認用の PDF と画像（A案・B案） |
+| `alt/assets/gemini-pose-*.jpg` | ジェミニ案の画像（線画版・カラー版） |
+| `alt/proof/` | マスター確認用の PDF と画像（A案・B案・C ジェミニ案） |
 | `alt/tools/alt_art.py` | ゲッティーの絵（`assets/chara2.webp`）からA・B案の絵を作る。A案の線は毎回少しずつ変わる |
 | `alt/tools/build_alt.py` | `alt/getty-alt.html` を組み立てる |
 | `alt/tools/proof_alt.js` | 確認用の画像を書き出す |
