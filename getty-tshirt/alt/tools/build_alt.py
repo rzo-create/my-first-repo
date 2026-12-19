@@ -21,7 +21,7 @@ def mask_uri(name):
 
 
 html = (root / 'source' / 'alt.src.html').read_text(encoding='utf-8')
-for key, name in (('__SKETCH__', 'alt_sketch.png'), ('__BCREAM__', 'alt_b_cream.png'), ('__BRED__', 'alt_b_red.png')):
+for key, name in (('__SKETCH__', 'alt_sketch.png'), ('__BCREAM__', 'alt_b_cream.png'), ('__BRED__', 'alt_b_red.png'), ('__LOGOMASK__', 'andone-logo-mask-640.png')):
     html = html.replace(key, mask_uri(name))
 for key, name in (('__GEMMONO__', 'gemini-pose-mono.jpg'), ('__GEMCOLOR__', 'gemini-pose-color.jpg')):
     html = html.replace(key, 'data:image/jpeg;base64,' + base64.b64encode((assets / name).read_bytes()).decode())

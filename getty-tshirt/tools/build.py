@@ -22,6 +22,8 @@ for key, name, mime in [
     ('__SIL_K__', 'sil_k.png', 'image/png'),
     ('__LOGO_W__', 'logo_w.png', 'image/png'),
     ('__LOGO_K__', 'logo_k.png', 'image/png'),
+    ('__OFFICIAL_DARK__', 'andone-logo-on-dark-640.png', 'image/png'),
+    ('__OFFICIAL_COLOR__', 'andone-logo-color-640.png', 'image/png'),
 ]:
     html = html.replace(key, data_uri(name, mime))
 (root / 'getty-tshirt.html').write_text(html, encoding='utf-8')

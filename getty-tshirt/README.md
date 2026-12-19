@@ -9,7 +9,7 @@
 
 **表**
 - 右胸（着る人から見て）: ゲッティーのシルエット（黒ボディは白、白ボディは黒）＋黄色いスプレーのにじみ
-- 左胸: お店のロゴ（AND ONE とボール）
+- 左胸: お店の正式な丸いロゴ（黒ボディは白抜き版、白ボディはカラー版）
 
 **背中（上から）**
 - 「AL DENTE」アーチ文字（赤、黄色のふち）
@@ -42,14 +42,28 @@ node tools/proof.js           # proof/getty-black.png と getty-white.png を書
 python3 -c "from PIL import Image; a=[Image.open(f'proof/getty-{c}.png').convert('RGB') for c in ('black','white')]; a[0].save('proof/getty-tshirt-proof.pdf', save_all=True, append_images=a[1:], resolution=144); [i.save(f'proof/getty-{c}.jpg', quality=90) for c,i in zip(('black','white'),a)]"
 ```
 
+## お店の正式ロゴ（logo フォルダ）
+
+正式な丸いロゴ（すぱげってぃー／AND ONE.／エンドワン＋まわりの英語）を、背景を透明にしたデータです。元の画像を2倍に大きくしています（約1800×1800ピクセル）。
+
+| ファイル | 使い道 |
+|---|---|
+| `logo/andone-logo-color.png` | 元の色のまま。白や明るい色の上に |
+| `logo/andone-logo-on-dark.png` | 黒い文字と英語を白にした版。黒や紺の上に |
+| `logo/andone-logo-mask.png` | 形だけ（白1色）。好きな1色に塗って使う |
+
+- 元の画像: `originals/andone-logo-official.jpg`（作り直しは `python3 tools/logo_cut.py`）
+- ボールの横の灰色の影と、まわりの英語の影は消しています
+- 大きく刷るなら、ロゴの元データ（.ai / .svg）を使うのが一番きれいです
+
 ## 別案（alt フォルダ）
 
 バスケブランドのマスコットTの雰囲気をまねた別案です。キャラ1体を胸の真ん中に置いて、色を絞っています（柄の大きさは最初の版の60%）。
 
 公開ページ（本人のみ閲覧可）: https://claude.ai/artifact/T46ySfUwysUpXCyhJGzBwa
 
-- **A. スケッチ線画（2色）:** 鉛筆で描いたような線画のゲッティー＋筆記体「Getty Al Dente」＋赤の「AND ONE SPAGHETTI」。ボディは緑（ミントの線）か黒（クリームの線）
-- **B. フォークとボール（2色）:** クリーム1色で塗ったゲッティーがボールとフォークを持つ。ボール（点の網）と頭のトマトだけ赤。「Twirlin' Noodle Court」＋赤の「AND ONE SPAGHETTI」。ボディは紺か黒
+- **A. スケッチ線画（1色）:** 鉛筆で描いたような線画のゲッティー＋筆記体「Getty Al Dente」＋お店の丸いロゴ（線と同じ色）。ボディは緑（ミントの線）か黒（クリームの線）
+- **B. フォークとボール（2色）:** クリーム1色で塗ったゲッティーがボールとフォークを持つ。ボール（点の網）と頭のトマトだけ赤。「Twirlin' Noodle Court」＋お店の丸いロゴ（クリーム色）。ボディは紺か黒
 - **C. ポーズのアイデア（ジェミニ案）:** 画像生成AIのジェミニが描いた、別ポーズの案（フォークを肩にかつぐ／指でボールを回す／ベンチでひと休み）。顔が元のゲッティーと少しちがうので、使うならゲッティーを描いた人に描き直してもらう
 
 | ファイル | 中身 |
@@ -57,6 +71,7 @@ python3 -c "from PIL import Image; a=[Image.open(f'proof/getty-{c}.png').convert
 | `alt/getty-alt.html` | 別案のページ（組み立て済み） |
 | `alt/source/alt.src.html` | ページの元データ |
 | `alt/assets/` | A案の線画、B案のクリーム部分と赤部分（色は付けずに形だけ持つマスク画像） |
+| `alt/assets/andone-logo-mask-640.png` | 下に入れる丸いロゴ（1色で塗るための形） |
 | `alt/assets/gemini-pose-*.jpg` | ジェミニ案の画像（線画版・カラー版） |
 | `alt/proof/` | マスター確認用の PDF と画像（A案・B案・C ジェミニ案） |
 | `alt/tools/alt_art.py` | ゲッティーの絵（`assets/chara2.webp`）からA・B案の絵を作る。A案の線は毎回少しずつ変わる |

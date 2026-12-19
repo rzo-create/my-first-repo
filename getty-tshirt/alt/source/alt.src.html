@@ -40,7 +40,9 @@ h2{font-family:var(--f-display);font-weight:400;font-size:28px;line-height:1.2;m
 /* A: sketch */
 .a-art{width:84%;aspect-ratio:573/620;--c:var(--line-ink);--m:url(__SKETCH__)}
 .a-name{font-family:var(--f-script);color:var(--line-ink);font-size:17cqw;line-height:1;margin-top:3%;transform:rotate(-4deg);white-space:nowrap}
-.sub{font-family:var(--f-block);color:var(--sub-red);font-size:6.2cqw;letter-spacing:.14em;margin-top:3%;white-space:nowrap}
+.badge{width:36%;aspect-ratio:640/613;margin-top:5%;--m:url(__LOGOMASK__)}
+.a1 .badge,.a2 .badge{--c:var(--line-ink)}
+.b1 .badge,.b2 .badge{--c:var(--fill)}
 .a1{--body:#1f5a49;--collar:#2b6e5b;--line-ink:#a8e3d1;--sub-red:#e0473a}
 .a2{--body:#141414;--collar:#2a2a2a;--line-ink:#f1e6cc;--sub-red:#d0262c}
 
@@ -80,7 +82,7 @@ footer{margin-top:32px;font-size:13px;color:var(--mute)}
     <h2>A. スケッチ線画</h2>
     <p>ゲッティーを鉛筆で描いたようなラフな線画にした案です。影の部分には斜めの線を入れて、手描きの感じを出しています。</p>
     <ul>
-      <li>ゲッティーは1色。下の「AND ONE SPAGHETTI」だけ赤で、全部で2色</li>
+      <li>色は1色だけ。下にお店の丸いロゴを線と同じ色で小さく。シルクスクリーン1版で刷れる</li>
       <li>下に筆記体で「Getty Al Dente」</li>
       <li>ボディは深い緑にミント色の線、黒にクリーム色の線</li>
     </ul>
@@ -93,8 +95,8 @@ footer{margin-top:32px;font-size:13px;color:var(--mute)}
     <h2>B. フォークとボール</h2>
     <p>片手にボール、もう片手に大きなフォーク。ゲッティーとフォークは1色で塗って、線の部分はボディの色が見えるように抜いています。</p>
     <ul>
-      <li>色は2色。ボール、頭のトマト、下の小さい文字が赤（ボールは細かい点の網）</li>
-      <li>下に「Twirlin' Noodle Court」と、赤の「AND ONE SPAGHETTI」</li>
+      <li>色は2色。ボールと頭のトマトだけ赤（ボールは細かい点の網）</li>
+      <li>下に「Twirlin' Noodle Court」と、お店の丸いロゴをクリーム色で小さく</li>
       <li>ボディは紺か黒に、クリームと赤</li>
     </ul>
   </div>
@@ -121,8 +123,8 @@ footer{margin-top:32px;font-size:13px;color:var(--mute)}
 <script>
 {
   const tee = (cls, label, inner) => `<div class="side"><div class="tee ${cls}"><svg class="body"><use href="#tee"/></svg><svg class="collar"><use href="#collar"/></svg><div class="print">${inner}</div></div><span>${label}</span></div>`;
-  const a = `<i class="ink a-art"></i><div class="a-name">Getty Al Dente</div><div class="sub">AND ONE SPAGHETTI</div>`;
-  const b = `<div class="b-art"><i class="ink b-cream"></i><i class="ink b-red"></i></div><div class="b-name">Twirlin' Noodle Court</div><div class="sub">AND ONE SPAGHETTI</div>`;
+  const a = `<i class="ink a-art"></i><div class="a-name">Getty Al Dente</div><i class="ink badge"></i>`;
+  const b = `<div class="b-art"><i class="ink b-cream"></i><i class="ink b-red"></i></div><div class="b-name">Twirlin' Noodle Court</div><i class="ink badge"></i>`;
   document.getElementById('pair-a').innerHTML = tee('a1', '緑ボディ', a) + tee('a2', '黒ボディ', a);
   document.getElementById('pair-b').innerHTML = tee('b1', '紺ボディ', b) + tee('b2', '黒ボディ', b);
 }
